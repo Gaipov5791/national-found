@@ -18,6 +18,23 @@ export type NewsItem = {
  */
 export const NEWS_ITEMS: readonly NewsItem[] = [
   {
+    id: "accounting-outsourcing",
+    date: "2026-11-26",
+    image: "/images/news/accounting-outsourcing.jpg",
+    title: {
+      RU: "Объявление о проведении открытого конкурса по отбору поставщика услуг по бухгалтерскому и налоговому сопровождению проектных компаний ОАО «Национальный инвестиционный фонд Кыргызской Республики» на условиях аутсорсинга",
+      KG: "«Кыргыз Республикасынын Улуттук инвестициялык фонду» ААКнын долбоордук компанияларын бухгалтердик жана салыктык коштоо боюнча аутсорсинг шартында кызмат көрсөтүүчүнү тандоо боюнча ачык сынак өткөрүү жөнүндө жарыя",
+      EN: "Announcement of an open tender for the selection of an accounting and tax outsourcing provider for the project companies of OJSC “National Investment Fund of the Kyrgyz Republic”",
+      ZH: "关于公开招标遴选为吉尔吉斯共和国国家投资基金项目公司提供会计与税务外包服务的供应商的公告",
+    },
+    excerpt: {
+      RU: "ОАО «Национальный инвестиционный фонд Кыргызской Республики» приглашает принять участие в открытом конкурсе по отбору поставщика услуг по бухгалтерскому и налоговому сопровождению проектных компаний Фонда на условиях аутсорсинга.",
+      KG: "«Кыргыз Республикасынын Улуттук инвестициялык фонду» ААК Фонддун долбоордук компанияларын бухгалтердик жана салыктык коштоо боюнча аутсорсинг шартында кызмат көрсөтүүчүнү тандоо боюнча ачык сынакка катышууга чакырат.",
+      EN: "OJSC “National Investment Fund of the Kyrgyz Republic” invites participation in an open tender to select a provider of accounting and tax support services for the Fund’s project companies on an outsourcing basis.",
+      ZH: "吉尔吉斯共和国国家投资基金邀请参与公开招标，以遴选为基金项目公司提供会计与税务外包服务的供应商。",
+    },
+  },
+  {
     id: "erp-system-development",
     date: "2026-11-10",
     image: "/images/news/soft.jpeg",
