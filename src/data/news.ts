@@ -18,6 +18,23 @@ export type NewsItem = {
  */
 export const NEWS_ITEMS: readonly NewsItem[] = [
   {
+    id: "board-selection-consultant",
+    date: "2026-12-08",
+    image: "/images/news/board-selection-consultant.jpg",
+    title: {
+      RU: "Объявление о проведении открытого конкурса по отбору консультанта по разработке внутренних нормативных документов по отбору руководителей и членов советов директоров проектных компаний ОАО «Национальный инвестиционный фонд Кыргызской Республики»",
+      KG: "«Кыргыз Республикасынын Улуттук инвестициялык фонду» ААКнын долбоордук компанияларынын жетекчилерин жана директорлор кеңештеринин мүчөлөрүн тандоо боюнча ички ченемдик документтерди иштеп чыгуу үчүн консультантты тандоо боюнча ачык сынак өткөрүү жөнүндө жарыя",
+      EN: "Announcement of an open tender for the selection of a consultant to develop internal regulatory documents on the selection of executives and members of the boards of directors of the project companies of OJSC “National Investment Fund of the Kyrgyz Republic”",
+      ZH: "关于公开招标遴选顾问，以编制吉尔吉斯共和国国家投资基金项目公司高管及董事会成员遴选内部规范性文件的公告",
+    },
+    excerpt: {
+      RU: "ОАО «Национальный инвестиционный фонд Кыргызской Республики» приглашает принять участие в открытом конкурсе по отбору консультанта по разработке внутренних нормативных документов по отбору руководителей и членов советов директоров проектных компаний Фонда.",
+      KG: "«Кыргыз Республикасынын Улуттук инвестициялык фонду» ААК Фонддун долбоордук компанияларынын жетекчилерин жана директорлор кеңештеринин мүчөлөрүн тандоо боюнча ички ченемдик документтерди иштеп чыгуу үчүн консультантты тандоо боюнча ачык сынакка катышууга чакырат.",
+      EN: "OJSC “National Investment Fund of the Kyrgyz Republic” invites participation in an open tender to select a consultant to develop internal regulatory documents on the selection of executives and members of the boards of directors of the Fund’s project companies.",
+      ZH: "吉尔吉斯共和国国家投资基金邀请参与公开招标，以遴选顾问编制基金项目公司高管及董事会成员遴选的内部规范性文件。",
+    },
+  },
+  {
     id: "accounting-outsourcing",
     date: "2026-11-26",
     image: "/images/news/accounting-outsourcing.jpg",
