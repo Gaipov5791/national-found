@@ -2,12 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { DetailInfoBlock, DetailPageLayout } from "@/components/DetailPageLayout";
 import { getAccreditationDocuments } from "@/lib/i18n/content";
 import { useT } from "@/lib/lang";
-import { pageMeta } from "@/lib/pageMeta";
+import { routeHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/partners-join")({
-  head: () => ({
-    meta: pageMeta("Стать партнёром — НИФ КР", "Аккредитация и документы для сотрудничества с Национальным инвестиционным фондом Кыргызской Республики."),
-  }),
+export const Route = createFileRoute("/{-$lang}/partners-join")({
+  head: ({ params }) => routeHead("partnersJoin", params.lang, "/partners-join"),
   component: PartnersJoinPage,
 });
 

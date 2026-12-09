@@ -1,18 +1,27 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, notFound } from "@tanstack/react-router";
 import { DetailPageLayout } from "@/components/DetailPageLayout";
+import { LocaleLink } from "@/components/LocaleLink";
 import { getLocalizedNewsArticle } from "@/data/newsArticle";
 import { getNewsById } from "@/data/news";
+import { pickL10n } from "@/lib/l10n";
 import { useLang, useT } from "@/lib/lang";
-import { pageMeta } from "@/lib/pageMeta";
+import { parseLangPrefix } from "@/lib/locale";
+import { newsArticleHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/news/$slug")({
+export const Route = createFileRoute("/{-$lang}/news/$slug")({
   loader: ({ params }) => {
+    const lang = parseLangPrefix(params.lang) ?? "RU";
     const item = getNewsById(params.slug);
-    return { title: item?.title.RU ?? null };
+    return {
+      title: item ? pickL10n(item.title, lang) : null,
+      description: item ? pickL10n(item.excerpt, lang) : null,
+    };
   },
-  head: ({ loaderData }) => ({
-    meta: pageMeta(loaderData?.title ? `${loaderData.title} — НИФ КР` : "Публикация — НИФ КР", loaderData?.title ?? "Публикация Национального инвестиционного фонда Кыргызской Республики."),
-  }),
+  head: ({ params, loaderData }) =>
+    newsArticleHead(params.lang, params.slug, {
+      title: loaderData?.title ?? null,
+      description: loaderData?.description ?? null,
+    }),
   component: NewsArticlePage,
 });
 
@@ -52,12 +61,12 @@ function NewsArticlePage() {
       />
 
       <div className="mt-10 border-t border-white/15 pt-6">
-        <Link
+        <LocaleLink
           to="/news"
           className="text-sm font-semibold tracking-[0.08em] text-white/75 transition hover:text-white"
         >
           ← {t.news.pageTitle}
-        </Link>
+        </LocaleLink>
       </div>
     </DetailPageLayout>
   );

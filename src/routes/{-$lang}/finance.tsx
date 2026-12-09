@@ -6,12 +6,10 @@ import { SectionCard } from "@/components/sections/SectionCard";
 import { DETAIL_CARDS_GRID } from "@/components/sections/sectionLayout";
 import { getFinanceCards } from "@/lib/i18n/content";
 import { useT } from "@/lib/lang";
-import { pageMeta } from "@/lib/pageMeta";
+import { routeHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/finance")({
-  head: () => ({
-    meta: pageMeta("Финансирование проектов — НИФ КР", "Инструменты финансирования инвестиционных проектов и подача заявки в Национальный инвестиционный фонд Кыргызской Республики."),
-  }),
+export const Route = createFileRoute("/{-$lang}/finance")({
+  head: ({ params }) => routeHead("finance", params.lang, "/finance"),
   component: FinancePage,
 });
 

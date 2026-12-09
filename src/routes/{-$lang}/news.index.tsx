@@ -1,15 +1,14 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { DetailPageLayout } from "@/components/DetailPageLayout";
+import { LocaleLink } from "@/components/LocaleLink";
 import { formatNewsDate, getNewsItems } from "@/data/news";
 import { pickL10n } from "@/lib/l10n";
 import { useLang, useT } from "@/lib/lang";
 import { cn } from "@/lib/utils";
-import { pageMeta } from "@/lib/pageMeta";
+import { routeHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/news/")({
-  head: () => ({
-    meta: pageMeta("Новости — НИФ КР", "Новости, события и публикации Национального инвестиционного фонда Кыргызской Республики."),
-  }),
+export const Route = createFileRoute("/{-$lang}/news/")({
+  head: ({ params }) => routeHead("news", params.lang, "/news"),
   component: NewsIndexPage,
 });
 
@@ -32,15 +31,14 @@ function NewsIndexPage() {
               key={item.id}
               className="overflow-hidden rounded-2xl border border-white/15 bg-white/10 shadow-sm backdrop-blur-sm transition hover:border-white/30 hover:bg-white/[0.14]"
             >
-              <Link
-                to="/news/$slug"
-                params={{ slug: item.id }}
+              <LocaleLink
+                to={`/news/${item.id}`}
                 className="block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 <div
                   className={cn(
                     "overflow-hidden bg-[#071426]",
-                    item.imageFit === "contain" ? "aspect-square" : "aspect-[16/10]"
+                    item.imageFit === "contain" ? "aspect-square" : "aspect-[16/10]",
                   )}
                 >
                   <img
@@ -48,7 +46,7 @@ function NewsIndexPage() {
                     alt=""
                     className={cn(
                       "h-full w-full",
-                      item.imageFit === "contain" ? "object-contain" : "object-cover"
+                      item.imageFit === "contain" ? "object-contain" : "object-cover",
                     )}
                     loading="lazy"
                     decoding="async"
@@ -58,7 +56,9 @@ function NewsIndexPage() {
                   <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-white/45">
                     {date}
                   </p>
-                  <h2 className="mt-2 font-display text-base font-bold text-white sm:text-lg">{title}</h2>
+                  <h2 className="mt-2 font-display text-base font-bold text-white sm:text-lg">
+                    {title}
+                  </h2>
                   <p className="mt-2 text-sm leading-relaxed text-white/70">{excerpt}</p>
                   <span className="mt-4 inline-flex text-sm font-semibold text-white/90">
                     {t.news.readMore}
@@ -67,7 +67,7 @@ function NewsIndexPage() {
                     </span>
                   </span>
                 </div>
-              </Link>
+              </LocaleLink>
             </article>
           );
         })}

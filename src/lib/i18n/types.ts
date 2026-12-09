@@ -62,6 +62,7 @@ export type Messages = {
     secretaryRole: string;
     regulatoryDocs: readonly string[];
     financialReports: readonly string[];
+    reportPending: string;
   };
   finance: {
     heading: string;
@@ -158,14 +159,37 @@ export type Messages = {
     previewImage: string;
     placeholders: readonly { title: string; date: string; excerpt: string }[];
   };
+  contactsPage: {
+    title: string;
+    intro: string;
+    emailLabel: string;
+    responseTime: string;
+    formTitle: string;
+    formIntro: string;
+    name: string;
+    phone: string;
+    email: string;
+    message: string;
+    submit: string;
+    submitting: string;
+    successTitle: string;
+    success: string;
+    errorTitle: string;
+    error: string;
+  };
+  sitemapPage: {
+    title: string;
+    intro: string;
+    newsTitle: string;
+  };
   footer: {
     addressLabel: string;
-    addressLines: readonly [string, string, string];
-    towerA: string;
-    rightWing: string;
+    addressLines: readonly string[];
     phoneLabel: string;
     hotlineLabel: string;
     qrLabel: string;
+    contactsLink: string;
+    sitemapLink: string;
     copyright: string;
     developer: string;
     backToTop: string;

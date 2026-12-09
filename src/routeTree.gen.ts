@@ -9,291 +9,401 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as AboutRouteImport } from './routes/about'
-import { Route as DirectionsRouteImport } from './routes/directions'
-import { Route as FinanceRouteImport } from './routes/finance'
-import { Route as MsbRouteImport } from './routes/msb'
-import { Route as NewsRouteImport } from './routes/news'
-import { Route as PartnersRouteImport } from './routes/partners'
-import { Route as PartnersCooperationRouteImport } from './routes/partners-cooperation'
-import { Route as PartnersJoinRouteImport } from './routes/partners-join'
-import { Route as PartnersRegistryRouteImport } from './routes/partners-registry'
-import { Route as NewsIndexRouteImport } from './routes/news.index'
-import { Route as NewsSlugRouteImport } from './routes/news.$slug'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as Char123LangChar125RouteRouteImport } from './routes/{-$lang}/route'
+import { Route as Char123LangChar125IndexRouteImport } from './routes/{-$lang}/index'
+import { Route as Char123LangChar125SitemapRouteImport } from './routes/{-$lang}/sitemap'
+import { Route as Char123LangChar125PartnersRegistryRouteImport } from './routes/{-$lang}/partners-registry'
+import { Route as Char123LangChar125PartnersJoinRouteImport } from './routes/{-$lang}/partners-join'
+import { Route as Char123LangChar125PartnersCooperationRouteImport } from './routes/{-$lang}/partners-cooperation'
+import { Route as Char123LangChar125PartnersRouteImport } from './routes/{-$lang}/partners'
+import { Route as Char123LangChar125NewsRouteImport } from './routes/{-$lang}/news'
+import { Route as Char123LangChar125MsbRouteImport } from './routes/{-$lang}/msb'
+import { Route as Char123LangChar125FinanceRouteImport } from './routes/{-$lang}/finance'
+import { Route as Char123LangChar125DirectionsRouteImport } from './routes/{-$lang}/directions'
+import { Route as Char123LangChar125ContactsRouteImport } from './routes/{-$lang}/contacts'
+import { Route as Char123LangChar125AboutRouteImport } from './routes/{-$lang}/about'
+import { Route as Char123LangChar125NewsIndexRouteImport } from './routes/{-$lang}/news.index'
+import { Route as Char123LangChar125NewsSlugRouteImport } from './routes/{-$lang}/news.$slug'
 
-const IndexRoute = IndexRouteImport.update({
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char123LangChar125RouteRoute = Char123LangChar125RouteRouteImport.update({
+  id: '/{-$lang}',
+  path: '/{-$lang}',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char123LangChar125IndexRoute = Char123LangChar125IndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => Char123LangChar125RouteRoute,
 } as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DirectionsRoute = DirectionsRouteImport.update({
-  id: '/directions',
-  path: '/directions',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FinanceRoute = FinanceRouteImport.update({
-  id: '/finance',
-  path: '/finance',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MsbRoute = MsbRouteImport.update({
-  id: '/msb',
-  path: '/msb',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NewsRoute = NewsRouteImport.update({
+const Char123LangChar125SitemapRoute =
+  Char123LangChar125SitemapRouteImport.update({
+    id: '/sitemap',
+    path: '/sitemap',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125PartnersRegistryRoute =
+  Char123LangChar125PartnersRegistryRouteImport.update({
+    id: '/partners-registry',
+    path: '/partners-registry',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125PartnersJoinRoute =
+  Char123LangChar125PartnersJoinRouteImport.update({
+    id: '/partners-join',
+    path: '/partners-join',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125PartnersCooperationRoute =
+  Char123LangChar125PartnersCooperationRouteImport.update({
+    id: '/partners-cooperation',
+    path: '/partners-cooperation',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125PartnersRoute =
+  Char123LangChar125PartnersRouteImport.update({
+    id: '/partners',
+    path: '/partners',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125NewsRoute = Char123LangChar125NewsRouteImport.update({
   id: '/news',
   path: '/news',
-  getParentRoute: () => rootRouteImport,
+  getParentRoute: () => Char123LangChar125RouteRoute,
 } as any)
-const PartnersRoute = PartnersRouteImport.update({
-  id: '/partners',
-  path: '/partners',
-  getParentRoute: () => rootRouteImport,
+const Char123LangChar125MsbRoute = Char123LangChar125MsbRouteImport.update({
+  id: '/msb',
+  path: '/msb',
+  getParentRoute: () => Char123LangChar125RouteRoute,
 } as any)
-const PartnersCooperationRoute = PartnersCooperationRouteImport.update({
-  id: '/partners-cooperation',
-  path: '/partners-cooperation',
-  getParentRoute: () => rootRouteImport,
+const Char123LangChar125FinanceRoute =
+  Char123LangChar125FinanceRouteImport.update({
+    id: '/finance',
+    path: '/finance',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125DirectionsRoute =
+  Char123LangChar125DirectionsRouteImport.update({
+    id: '/directions',
+    path: '/directions',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125ContactsRoute =
+  Char123LangChar125ContactsRouteImport.update({
+    id: '/contacts',
+    path: '/contacts',
+    getParentRoute: () => Char123LangChar125RouteRoute,
+  } as any)
+const Char123LangChar125AboutRoute = Char123LangChar125AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => Char123LangChar125RouteRoute,
 } as any)
-const PartnersJoinRoute = PartnersJoinRouteImport.update({
-  id: '/partners-join',
-  path: '/partners-join',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PartnersRegistryRoute = PartnersRegistryRouteImport.update({
-  id: '/partners-registry',
-  path: '/partners-registry',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const NewsIndexRoute = NewsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => NewsRoute,
-} as any)
-const NewsSlugRoute = NewsSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => NewsRoute,
-} as any)
+const Char123LangChar125NewsIndexRoute =
+  Char123LangChar125NewsIndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => Char123LangChar125NewsRoute,
+  } as any)
+const Char123LangChar125NewsSlugRoute =
+  Char123LangChar125NewsSlugRouteImport.update({
+    id: '/$slug',
+    path: '/$slug',
+    getParentRoute: () => Char123LangChar125NewsRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
-  '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/directions': typeof DirectionsRoute
-  '/finance': typeof FinanceRoute
-  '/msb': typeof MsbRoute
-  '/news': typeof NewsRouteWithChildren
-  '/partners': typeof PartnersRoute
-  '/partners-cooperation': typeof PartnersCooperationRoute
-  '/partners-join': typeof PartnersJoinRoute
-  '/partners-registry': typeof PartnersRegistryRoute
-  '/news/$slug': typeof NewsSlugRoute
-  '/news/': typeof NewsIndexRoute
+  '/{-$lang}': typeof Char123LangChar125RouteRouteWithChildren
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/{-$lang}/about': typeof Char123LangChar125AboutRoute
+  '/{-$lang}/contacts': typeof Char123LangChar125ContactsRoute
+  '/{-$lang}/directions': typeof Char123LangChar125DirectionsRoute
+  '/{-$lang}/finance': typeof Char123LangChar125FinanceRoute
+  '/{-$lang}/msb': typeof Char123LangChar125MsbRoute
+  '/{-$lang}/news': typeof Char123LangChar125NewsRouteWithChildren
+  '/{-$lang}/partners': typeof Char123LangChar125PartnersRoute
+  '/{-$lang}/partners-cooperation': typeof Char123LangChar125PartnersCooperationRoute
+  '/{-$lang}/partners-join': typeof Char123LangChar125PartnersJoinRoute
+  '/{-$lang}/partners-registry': typeof Char123LangChar125PartnersRegistryRoute
+  '/{-$lang}/sitemap': typeof Char123LangChar125SitemapRoute
+  '/{-$lang}/': typeof Char123LangChar125IndexRoute
+  '/{-$lang}/news/$slug': typeof Char123LangChar125NewsSlugRoute
+  '/{-$lang}/news/': typeof Char123LangChar125NewsIndexRoute
 }
 export interface FileRoutesByTo {
-  '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/directions': typeof DirectionsRoute
-  '/finance': typeof FinanceRoute
-  '/msb': typeof MsbRoute
-  '/partners': typeof PartnersRoute
-  '/partners-cooperation': typeof PartnersCooperationRoute
-  '/partners-join': typeof PartnersJoinRoute
-  '/partners-registry': typeof PartnersRegistryRoute
-  '/news/$slug': typeof NewsSlugRoute
-  '/news': typeof NewsIndexRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/{-$lang}/about': typeof Char123LangChar125AboutRoute
+  '/{-$lang}/contacts': typeof Char123LangChar125ContactsRoute
+  '/{-$lang}/directions': typeof Char123LangChar125DirectionsRoute
+  '/{-$lang}/finance': typeof Char123LangChar125FinanceRoute
+  '/{-$lang}/msb': typeof Char123LangChar125MsbRoute
+  '/{-$lang}/partners': typeof Char123LangChar125PartnersRoute
+  '/{-$lang}/partners-cooperation': typeof Char123LangChar125PartnersCooperationRoute
+  '/{-$lang}/partners-join': typeof Char123LangChar125PartnersJoinRoute
+  '/{-$lang}/partners-registry': typeof Char123LangChar125PartnersRegistryRoute
+  '/{-$lang}/sitemap': typeof Char123LangChar125SitemapRoute
+  '/{-$lang}': typeof Char123LangChar125IndexRoute
+  '/{-$lang}/news/$slug': typeof Char123LangChar125NewsSlugRoute
+  '/{-$lang}/news': typeof Char123LangChar125NewsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
-  '/': typeof IndexRoute
-  '/about': typeof AboutRoute
-  '/directions': typeof DirectionsRoute
-  '/finance': typeof FinanceRoute
-  '/msb': typeof MsbRoute
-  '/news': typeof NewsRouteWithChildren
-  '/partners': typeof PartnersRoute
-  '/partners-cooperation': typeof PartnersCooperationRoute
-  '/partners-join': typeof PartnersJoinRoute
-  '/partners-registry': typeof PartnersRegistryRoute
-  '/news/$slug': typeof NewsSlugRoute
-  '/news/': typeof NewsIndexRoute
+  '/{-$lang}': typeof Char123LangChar125RouteRouteWithChildren
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/{-$lang}/about': typeof Char123LangChar125AboutRoute
+  '/{-$lang}/contacts': typeof Char123LangChar125ContactsRoute
+  '/{-$lang}/directions': typeof Char123LangChar125DirectionsRoute
+  '/{-$lang}/finance': typeof Char123LangChar125FinanceRoute
+  '/{-$lang}/msb': typeof Char123LangChar125MsbRoute
+  '/{-$lang}/news': typeof Char123LangChar125NewsRouteWithChildren
+  '/{-$lang}/partners': typeof Char123LangChar125PartnersRoute
+  '/{-$lang}/partners-cooperation': typeof Char123LangChar125PartnersCooperationRoute
+  '/{-$lang}/partners-join': typeof Char123LangChar125PartnersJoinRoute
+  '/{-$lang}/partners-registry': typeof Char123LangChar125PartnersRegistryRoute
+  '/{-$lang}/sitemap': typeof Char123LangChar125SitemapRoute
+  '/{-$lang}/': typeof Char123LangChar125IndexRoute
+  '/{-$lang}/news/$slug': typeof Char123LangChar125NewsSlugRoute
+  '/{-$lang}/news/': typeof Char123LangChar125NewsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    | '/'
-    | '/about'
-    | '/directions'
-    | '/finance'
-    | '/msb'
-    | '/news'
-    | '/partners'
-    | '/partners-cooperation'
-    | '/partners-join'
-    | '/partners-registry'
-    | '/news/$slug'
-    | '/news/'
+    | '/{-$lang}'
+    | '/sitemap.xml'
+    | '/{-$lang}/about'
+    | '/{-$lang}/contacts'
+    | '/{-$lang}/directions'
+    | '/{-$lang}/finance'
+    | '/{-$lang}/msb'
+    | '/{-$lang}/news'
+    | '/{-$lang}/partners'
+    | '/{-$lang}/partners-cooperation'
+    | '/{-$lang}/partners-join'
+    | '/{-$lang}/partners-registry'
+    | '/{-$lang}/sitemap'
+    | '/{-$lang}/'
+    | '/{-$lang}/news/$slug'
+    | '/{-$lang}/news/'
   fileRoutesByTo: FileRoutesByTo
   to:
-    | '/'
-    | '/about'
-    | '/directions'
-    | '/finance'
-    | '/msb'
-    | '/partners'
-    | '/partners-cooperation'
-    | '/partners-join'
-    | '/partners-registry'
-    | '/news/$slug'
-    | '/news'
+    | '/sitemap.xml'
+    | '/{-$lang}/about'
+    | '/{-$lang}/contacts'
+    | '/{-$lang}/directions'
+    | '/{-$lang}/finance'
+    | '/{-$lang}/msb'
+    | '/{-$lang}/partners'
+    | '/{-$lang}/partners-cooperation'
+    | '/{-$lang}/partners-join'
+    | '/{-$lang}/partners-registry'
+    | '/{-$lang}/sitemap'
+    | '/{-$lang}'
+    | '/{-$lang}/news/$slug'
+    | '/{-$lang}/news'
   id:
     | '__root__'
-    | '/'
-    | '/about'
-    | '/directions'
-    | '/finance'
-    | '/msb'
-    | '/news'
-    | '/partners'
-    | '/partners-cooperation'
-    | '/partners-join'
-    | '/partners-registry'
-    | '/news/$slug'
-    | '/news/'
+    | '/{-$lang}'
+    | '/sitemap.xml'
+    | '/{-$lang}/about'
+    | '/{-$lang}/contacts'
+    | '/{-$lang}/directions'
+    | '/{-$lang}/finance'
+    | '/{-$lang}/msb'
+    | '/{-$lang}/news'
+    | '/{-$lang}/partners'
+    | '/{-$lang}/partners-cooperation'
+    | '/{-$lang}/partners-join'
+    | '/{-$lang}/partners-registry'
+    | '/{-$lang}/sitemap'
+    | '/{-$lang}/'
+    | '/{-$lang}/news/$slug'
+    | '/{-$lang}/news/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
-  IndexRoute: typeof IndexRoute
-  AboutRoute: typeof AboutRoute
-  DirectionsRoute: typeof DirectionsRoute
-  FinanceRoute: typeof FinanceRoute
-  MsbRoute: typeof MsbRoute
-  NewsRoute: typeof NewsRouteWithChildren
-  PartnersRoute: typeof PartnersRoute
-  PartnersCooperationRoute: typeof PartnersCooperationRoute
-  PartnersJoinRoute: typeof PartnersJoinRoute
-  PartnersRegistryRoute: typeof PartnersRegistryRoute
+  Char123LangChar125RouteRoute: typeof Char123LangChar125RouteRouteWithChildren
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}': {
+      id: '/{-$lang}'
+      path: '/{-$lang}'
+      fullPath: '/{-$lang}'
+      preLoaderRoute: typeof Char123LangChar125RouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$lang}/': {
+      id: '/{-$lang}/'
       path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/{-$lang}/'
+      preLoaderRoute: typeof Char123LangChar125IndexRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
     }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
-      parentRoute: typeof rootRouteImport
+    '/{-$lang}/sitemap': {
+      id: '/{-$lang}/sitemap'
+      path: '/sitemap'
+      fullPath: '/{-$lang}/sitemap'
+      preLoaderRoute: typeof Char123LangChar125SitemapRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
     }
-    '/directions': {
-      id: '/directions'
-      path: '/directions'
-      fullPath: '/directions'
-      preLoaderRoute: typeof DirectionsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/finance': {
-      id: '/finance'
-      path: '/finance'
-      fullPath: '/finance'
-      preLoaderRoute: typeof FinanceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/msb': {
-      id: '/msb'
-      path: '/msb'
-      fullPath: '/msb'
-      preLoaderRoute: typeof MsbRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/news': {
-      id: '/news'
-      path: '/news'
-      fullPath: '/news'
-      preLoaderRoute: typeof NewsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/partners': {
-      id: '/partners'
-      path: '/partners'
-      fullPath: '/partners'
-      preLoaderRoute: typeof PartnersRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/partners-cooperation': {
-      id: '/partners-cooperation'
-      path: '/partners-cooperation'
-      fullPath: '/partners-cooperation'
-      preLoaderRoute: typeof PartnersCooperationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/partners-join': {
-      id: '/partners-join'
-      path: '/partners-join'
-      fullPath: '/partners-join'
-      preLoaderRoute: typeof PartnersJoinRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/partners-registry': {
-      id: '/partners-registry'
+    '/{-$lang}/partners-registry': {
+      id: '/{-$lang}/partners-registry'
       path: '/partners-registry'
-      fullPath: '/partners-registry'
-      preLoaderRoute: typeof PartnersRegistryRouteImport
-      parentRoute: typeof rootRouteImport
+      fullPath: '/{-$lang}/partners-registry'
+      preLoaderRoute: typeof Char123LangChar125PartnersRegistryRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
     }
-    '/news/': {
-      id: '/news/'
+    '/{-$lang}/partners-join': {
+      id: '/{-$lang}/partners-join'
+      path: '/partners-join'
+      fullPath: '/{-$lang}/partners-join'
+      preLoaderRoute: typeof Char123LangChar125PartnersJoinRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/partners-cooperation': {
+      id: '/{-$lang}/partners-cooperation'
+      path: '/partners-cooperation'
+      fullPath: '/{-$lang}/partners-cooperation'
+      preLoaderRoute: typeof Char123LangChar125PartnersCooperationRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/partners': {
+      id: '/{-$lang}/partners'
+      path: '/partners'
+      fullPath: '/{-$lang}/partners'
+      preLoaderRoute: typeof Char123LangChar125PartnersRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/news': {
+      id: '/{-$lang}/news'
+      path: '/news'
+      fullPath: '/{-$lang}/news'
+      preLoaderRoute: typeof Char123LangChar125NewsRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/msb': {
+      id: '/{-$lang}/msb'
+      path: '/msb'
+      fullPath: '/{-$lang}/msb'
+      preLoaderRoute: typeof Char123LangChar125MsbRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/finance': {
+      id: '/{-$lang}/finance'
+      path: '/finance'
+      fullPath: '/{-$lang}/finance'
+      preLoaderRoute: typeof Char123LangChar125FinanceRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/directions': {
+      id: '/{-$lang}/directions'
+      path: '/directions'
+      fullPath: '/{-$lang}/directions'
+      preLoaderRoute: typeof Char123LangChar125DirectionsRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/contacts': {
+      id: '/{-$lang}/contacts'
+      path: '/contacts'
+      fullPath: '/{-$lang}/contacts'
+      preLoaderRoute: typeof Char123LangChar125ContactsRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/about': {
+      id: '/{-$lang}/about'
+      path: '/about'
+      fullPath: '/{-$lang}/about'
+      preLoaderRoute: typeof Char123LangChar125AboutRouteImport
+      parentRoute: typeof Char123LangChar125RouteRoute
+    }
+    '/{-$lang}/news/': {
+      id: '/{-$lang}/news/'
       path: '/'
-      fullPath: '/news/'
-      preLoaderRoute: typeof NewsIndexRouteImport
-      parentRoute: typeof NewsRoute
+      fullPath: '/{-$lang}/news/'
+      preLoaderRoute: typeof Char123LangChar125NewsIndexRouteImport
+      parentRoute: typeof Char123LangChar125NewsRoute
     }
-    '/news/$slug': {
-      id: '/news/$slug'
+    '/{-$lang}/news/$slug': {
+      id: '/{-$lang}/news/$slug'
       path: '/$slug'
-      fullPath: '/news/$slug'
-      preLoaderRoute: typeof NewsSlugRouteImport
-      parentRoute: typeof NewsRoute
+      fullPath: '/{-$lang}/news/$slug'
+      preLoaderRoute: typeof Char123LangChar125NewsSlugRouteImport
+      parentRoute: typeof Char123LangChar125NewsRoute
     }
   }
 }
 
-interface NewsRouteChildren {
-  NewsSlugRoute: typeof NewsSlugRoute
-  NewsIndexRoute: typeof NewsIndexRoute
+interface Char123LangChar125NewsRouteChildren {
+  Char123LangChar125NewsSlugRoute: typeof Char123LangChar125NewsSlugRoute
+  Char123LangChar125NewsIndexRoute: typeof Char123LangChar125NewsIndexRoute
 }
 
-const NewsRouteChildren: NewsRouteChildren = {
-  NewsSlugRoute: NewsSlugRoute,
-  NewsIndexRoute: NewsIndexRoute,
+const Char123LangChar125NewsRouteChildren: Char123LangChar125NewsRouteChildren =
+  {
+    Char123LangChar125NewsSlugRoute: Char123LangChar125NewsSlugRoute,
+    Char123LangChar125NewsIndexRoute: Char123LangChar125NewsIndexRoute,
+  }
+
+const Char123LangChar125NewsRouteWithChildren =
+  Char123LangChar125NewsRoute._addFileChildren(
+    Char123LangChar125NewsRouteChildren,
+  )
+
+interface Char123LangChar125RouteRouteChildren {
+  Char123LangChar125AboutRoute: typeof Char123LangChar125AboutRoute
+  Char123LangChar125ContactsRoute: typeof Char123LangChar125ContactsRoute
+  Char123LangChar125DirectionsRoute: typeof Char123LangChar125DirectionsRoute
+  Char123LangChar125FinanceRoute: typeof Char123LangChar125FinanceRoute
+  Char123LangChar125MsbRoute: typeof Char123LangChar125MsbRoute
+  Char123LangChar125NewsRoute: typeof Char123LangChar125NewsRouteWithChildren
+  Char123LangChar125PartnersRoute: typeof Char123LangChar125PartnersRoute
+  Char123LangChar125PartnersCooperationRoute: typeof Char123LangChar125PartnersCooperationRoute
+  Char123LangChar125PartnersJoinRoute: typeof Char123LangChar125PartnersJoinRoute
+  Char123LangChar125PartnersRegistryRoute: typeof Char123LangChar125PartnersRegistryRoute
+  Char123LangChar125SitemapRoute: typeof Char123LangChar125SitemapRoute
+  Char123LangChar125IndexRoute: typeof Char123LangChar125IndexRoute
 }
 
-const NewsRouteWithChildren = NewsRoute._addFileChildren(NewsRouteChildren)
+const Char123LangChar125RouteRouteChildren: Char123LangChar125RouteRouteChildren =
+  {
+    Char123LangChar125AboutRoute: Char123LangChar125AboutRoute,
+    Char123LangChar125ContactsRoute: Char123LangChar125ContactsRoute,
+    Char123LangChar125DirectionsRoute: Char123LangChar125DirectionsRoute,
+    Char123LangChar125FinanceRoute: Char123LangChar125FinanceRoute,
+    Char123LangChar125MsbRoute: Char123LangChar125MsbRoute,
+    Char123LangChar125NewsRoute: Char123LangChar125NewsRouteWithChildren,
+    Char123LangChar125PartnersRoute: Char123LangChar125PartnersRoute,
+    Char123LangChar125PartnersCooperationRoute:
+      Char123LangChar125PartnersCooperationRoute,
+    Char123LangChar125PartnersJoinRoute: Char123LangChar125PartnersJoinRoute,
+    Char123LangChar125PartnersRegistryRoute:
+      Char123LangChar125PartnersRegistryRoute,
+    Char123LangChar125SitemapRoute: Char123LangChar125SitemapRoute,
+    Char123LangChar125IndexRoute: Char123LangChar125IndexRoute,
+  }
+
+const Char123LangChar125RouteRouteWithChildren =
+  Char123LangChar125RouteRoute._addFileChildren(
+    Char123LangChar125RouteRouteChildren,
+  )
 
 const rootRouteChildren: RootRouteChildren = {
-  IndexRoute: IndexRoute,
-  AboutRoute: AboutRoute,
-  DirectionsRoute: DirectionsRoute,
-  FinanceRoute: FinanceRoute,
-  MsbRoute: MsbRoute,
-  NewsRoute: NewsRouteWithChildren,
-  PartnersRoute: PartnersRoute,
-  PartnersCooperationRoute: PartnersCooperationRoute,
-  PartnersJoinRoute: PartnersJoinRoute,
-  PartnersRegistryRoute: PartnersRegistryRoute,
+  Char123LangChar125RouteRoute: Char123LangChar125RouteRouteWithChildren,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

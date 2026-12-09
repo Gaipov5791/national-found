@@ -1,33 +1,23 @@
 import type { Lang } from "@/lib/lang";
+import { en } from "@/lib/i18n/en";
+import { kg } from "@/lib/i18n/kg";
 import { ru } from "@/lib/i18n/ru";
+import { zh } from "@/lib/i18n/zh";
 import type { Messages } from "@/lib/i18n/types";
 
 export type { Messages } from "@/lib/i18n/types";
 
-const cache: Partial<Record<Lang, Messages>> = { RU: ru };
+const ALL: Record<Lang, Messages> = { RU: ru, EN: en, KG: kg, ZH: zh };
 
-export function peekMessages(lang: Lang): Messages | undefined {
-  return cache[lang];
+export function peekMessages(lang: Lang): Messages {
+  return ALL[lang];
 }
 
-/** Dictionary for `lang` once it has been loaded. Russian is always available. */
+/** UI dictionary. All four languages are loaded together so a localized URL renders in that language on the first response. */
 export function getMessages(lang: Lang): Messages {
-  return cache[lang] ?? ru;
+  return ALL[lang];
 }
 
 export async function loadMessages(lang: Lang): Promise<Messages> {
-  const cached = cache[lang];
-  if (cached) return cached;
-
-  const messages =
-    lang === "KG"
-      ? (await import("@/lib/i18n/kg")).kg
-      : lang === "EN"
-        ? (await import("@/lib/i18n/en")).en
-        : lang === "ZH"
-          ? (await import("@/lib/i18n/zh")).zh
-          : ru;
-
-  cache[lang] = messages;
-  return messages;
+  return ALL[lang];
 }

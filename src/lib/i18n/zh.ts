@@ -116,11 +116,11 @@ export const zh: Messages = {
       "《吉尔吉斯共和国国家投资基金公开股份公司章程》",
     ],
     financialReports: ["2025年度财务报告"],
+    reportPending: "2025年度报告将于批准后公布",
   },
   finance: {
     heading: "项目融资",
-    blurb:
-      "我们提供现代化融资工具，助力吸引投资，并推动吉尔吉斯共和国战略项目的顺利实施。",
+    blurb: "我们提供现代化融资工具，助力吸引投资，并推动吉尔吉斯共和国战略项目的顺利实施。",
     pageTitle: "项目融资",
     toolsTitle: "基金工具",
     toolsBody:
@@ -162,12 +162,10 @@ export const zh: Messages = {
   },
   directions: {
     heading: "重点发展方向",
-    blurb:
-      "国家投资基金重点支持具有较高发展潜力、对吉尔吉斯共和国经济发展具有重要意义的重点行业。",
+    blurb: "国家投资基金重点支持具有较高发展潜力、对吉尔吉斯共和国经济发展具有重要意义的重点行业。",
     pageTitle: "重点发展方向",
     focusTitle: "行业重点",
-    focusBody:
-      "优先支持能够产生长期经济效益、创造就业并推动地区基础设施建设的项目。",
+    focusBody: "优先支持能够产生长期经济效益、创造就业并推动地区基础设施建设的项目。",
     cards: [
       {
         title: "工业及加工产业",
@@ -217,8 +215,7 @@ export const zh: Messages = {
     mapHint:
       "吉尔吉斯共和国地图轮廓以周边国家为背景显示。地图上的标注点代表已实施项目的地区和城市，标注中的数字表示该地区的项目数量。",
     mapPanelIdle: "请选择地区",
-    mapPanelHint:
-      "点击地图上的标注点，可查看该地区的项目详情、融资金额及实施进展。",
+    mapPanelHint: "点击地图上的标注点，可查看该地区的项目详情、融资金额及实施进展。",
     selectRegion: "地区",
     projectsInRegion: "本地区项目",
     statusActive: "实施中",
@@ -239,15 +236,13 @@ export const zh: Messages = {
     strategyBody:
       "合作伙伴关系有助于引入国际经验、拓展融资渠道，并在重点经济领域实施大型投资项目。",
     registryTitle: "合作伙伴名录",
-    registryIntro:
-      "合作伙伴名录收录了为吉尔吉斯共和国国家投资基金提供专业服务的机构。",
+    registryIntro: "合作伙伴名录收录了为吉尔吉斯共和国国家投资基金提供专业服务的机构。",
     cooperationTitle: "国际与区域合作",
     cooperationIntro:
       "国家投资基金积极发展与国际及区域组织的合作，共同推动吉尔吉斯共和国战略项目的实施。",
     cooperationPartnersTitle: "合作伙伴",
     joinTitle: "成为合作伙伴",
-    joinIntro:
-      "请查阅希望成为吉尔吉斯共和国国家投资基金合作伙伴的公司所需满足的认证标准。",
+    joinIntro: "请查阅希望成为吉尔吉斯共和国国家投资基金合作伙伴的公司所需满足的认证标准。",
     docsTitle: "文件",
     accreditationTitle: "认证标准",
     actions: {
@@ -255,13 +250,7 @@ export const zh: Messages = {
       cooperation: "国际与区域合作",
       join: "成为合作伙伴",
     },
-    registryCategories: [
-      "审计服务",
-      "会计服务",
-      "评估服务",
-      "保险服务",
-      "法律服务",
-    ],
+    registryCategories: ["审计服务", "会计服务", "评估服务", "保险服务", "法律服务"],
     accreditationDocs: [
       "审计公司认证标准",
       "会计公司认证标准",
@@ -278,8 +267,7 @@ export const zh: Messages = {
     pageTitle: "新闻",
     pageIntro: "有关吉尔吉斯共和国国家投资基金活动的最新内容。",
     updatesTitle: "关注动态",
-    updatesBody:
-      "我们发布有关新项目、合作伙伴关系以及吉尔吉斯共和国国家投资基金重要活动的信息。",
+    updatesBody: "我们发布有关新项目、合作伙伴关系以及吉尔吉斯共和国国家投资基金重要活动的信息。",
     previewDescription: "新闻简介",
     previewImage: "图片",
     placeholders: [
@@ -300,19 +288,38 @@ export const zh: Messages = {
       },
     ],
   },
+  contactsPage: {
+    title: "联系我们",
+    intro: "吉尔吉斯共和国国家投资基金的地址、电话和电子邮箱。",
+    emailLabel: "电子邮箱",
+    responseTime: "来信将在工作日处理。",
+    formTitle: "致信基金",
+    formIntro: "请发送消息，我们将在工作日回复。",
+    name: "姓名",
+    phone: "电话",
+    email: "电子邮箱",
+    message: "消息",
+    submit: "发送",
+    submitting: "发送中…",
+    successTitle: "消息已发送",
+    success: "谢谢。我们将在工作日回复。",
+    errorTitle: "发送失败",
+    error: "请检查填写内容后重试。",
+  },
+  sitemapPage: {
+    title: "网站地图",
+    intro: "吉尔吉斯共和国国家投资基金网站页面。",
+    newsTitle: "新闻",
+  },
   footer: {
     addressLabel: "地址",
-    addressLines: [
-      "吉尔吉斯共和国，720001",
-      "比什凯克市托克托古拉街125/1号，“Avangard”商务中心，",
-      "8层，",
-    ],
-    towerA: "A座",
-    rightWing: "右翼",
+    addressLines: ["吉尔吉斯共和国，720016", "比什凯克市萨莫伊连科街34号"],
     phoneLabel: "电话",
     hotlineLabel: "举报热线",
     qrLabel: "手机打开网站",
-    copyright: "© 2026 公共基金会“项目与倡议实施基金”",
+    contactsLink: "联系我们",
+    sitemapLink: "网站地图",
+    copyright: "© 2026 吉尔吉斯共和国国家投资基金开放式股份公司",
     developer: "开发者：Gaipov Bakyt",
     backToTop: "返回顶部",
   },

@@ -18,7 +18,7 @@ export function langDisplayLabel(lang: Lang): string {
   return lang === "ZH" ? "CN" : lang;
 }
 
-const HTML_LANG: Record<Lang, string> = {
+export const HTML_LANG: Record<Lang, string> = {
   RU: "ru",
   KG: "ky",
   EN: "en",
@@ -36,30 +36,41 @@ const LangContext = createContext<LangContextValue | null>(null);
 export function LangProvider({
   children,
   initialLang = "RU",
+  navigateToLang,
 }: {
   children: ReactNode;
   initialLang?: Lang;
+  /** When set, the language control changes the URL instead of only the in-memory dictionary. */
+  navigateToLang?: (lang: Lang) => void;
 }) {
   const [lang, setLangState] = useState<Lang>(initialLang);
   const [t, setT] = useState<Messages>(() => getMessages(initialLang));
   const requestId = useRef(0);
 
-  const setLang = useCallback((next: Lang) => {
-    const cached = peekMessages(next);
-    if (cached) {
-      requestId.current += 1;
-      setLangState(next);
-      setT(cached);
-      return;
-    }
+  const setLang = useCallback(
+    (next: Lang) => {
+      if (navigateToLang) {
+        navigateToLang(next);
+        return;
+      }
 
-    const id = ++requestId.current;
-    void loadMessages(next).then((messages) => {
-      if (requestId.current !== id) return;
-      setLangState(next);
-      setT(messages);
-    });
-  }, []);
+      const cached = peekMessages(next);
+      if (cached) {
+        requestId.current += 1;
+        setLangState(next);
+        setT(cached);
+        return;
+      }
+
+      const id = ++requestId.current;
+      void loadMessages(next).then((messages) => {
+        if (requestId.current !== id) return;
+        setLangState(next);
+        setT(messages);
+      });
+    },
+    [navigateToLang],
+  );
 
   useEffect(() => {
     document.documentElement.lang = HTML_LANG[lang];

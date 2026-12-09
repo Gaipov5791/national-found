@@ -3,12 +3,10 @@ import { DetailInfoBlock, DetailPageLayout } from "@/components/DetailPageLayout
 import { PartnerLogoGrid } from "@/components/PartnerLogoGrid";
 import { COOPERATION_PARTNERS } from "@/data/partners";
 import { useT } from "@/lib/lang";
-import { pageMeta } from "@/lib/pageMeta";
+import { routeHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/partners-cooperation")({
-  head: () => ({
-    meta: pageMeta("Международное и региональное сотрудничество — НИФ КР", "Международные и региональные партнёры Национального инвестиционного фонда Кыргызской Республики."),
-  }),
+export const Route = createFileRoute("/{-$lang}/partners-cooperation")({
+  head: ({ params }) => routeHead("partnersCooperation", params.lang, "/partners-cooperation"),
   component: PartnersCooperationPage,
 });
 

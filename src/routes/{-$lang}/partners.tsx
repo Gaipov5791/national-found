@@ -1,12 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { DetailInfoBlock, DetailPageLayout } from "@/components/DetailPageLayout";
 import { useT } from "@/lib/lang";
-import { pageMeta } from "@/lib/pageMeta";
+import { routeHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/partners")({
-  head: () => ({
-    meta: pageMeta("Партнёры — НИФ КР", "Стратегические партнёры и сотрудничество с Национальным инвестиционным фондом Кыргызской Республики."),
-  }),
+export const Route = createFileRoute("/{-$lang}/partners")({
+  head: ({ params }) => routeHead("partners", params.lang, "/partners"),
   component: PartnersPage,
 });
 

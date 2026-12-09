@@ -116,6 +116,7 @@ export const en: Messages = {
       "Charter of OJSC “National Investment Fund of the Kyrgyz Republic”",
     ],
     financialReports: ["Statement of financial results for 2025"],
+    reportPending: "The 2025 annual report will be published after approval",
   },
   finance: {
     heading: "PROJECT FINANCING",
@@ -214,7 +215,8 @@ export const en: Messages = {
     statSplit:
       "Portfolio mix: loans and investments — {loans}, grants — {grants} ({grantCount} projects). Click a map point to see the district total and its share of the overall portfolio.",
     mapTitle: "SME projects map",
-    mapHint: "Kyrgyzstan’s outline is highlighted against neighbouring countries. Points mark districts and cities with projects; the number on a point shows how many projects are there.",
+    mapHint:
+      "Kyrgyzstan’s outline is highlighted against neighbouring countries. Points mark districts and cities with projects; the number on a point shows how many projects are there.",
     mapPanelIdle: "Select a district",
     mapPanelHint:
       "Click a point on the map to open district projects, financing amounts and implementation status.",
@@ -275,7 +277,8 @@ export const en: Messages = {
       "Here we share updates on the National Investment Fund’s work: the launch and progress of investment projects, partnerships with business and international institutions, open selections of consultants and management companies, vacancies, and the accreditation of professional partners. Stay tuned to be among the first to learn about decisions that shape Kyrgyzstan’s investment climate and economic development.",
     readMore: "Read more",
     pageTitle: "News",
-    pageIntro: "Current materials on the activities of the National Investment Fund of the Kyrgyz Republic.",
+    pageIntro:
+      "Current materials on the activities of the National Investment Fund of the Kyrgyz Republic.",
     updatesTitle: "Stay updated",
     updatesBody:
       "We publish information about new projects, partnerships, and key events in the work of the National Investment Fund of the Kyrgyz Republic.",
@@ -299,19 +302,39 @@ export const en: Messages = {
       },
     ],
   },
+  contactsPage: {
+    title: "Contacts",
+    intro:
+      "Address, phone numbers, and email of the National Investment Fund of the Kyrgyz Republic.",
+    emailLabel: "Email",
+    responseTime: "Messages are reviewed on business days.",
+    formTitle: "Write to the Fund",
+    formIntro: "Send a message — we reply on business days.",
+    name: "Name",
+    phone: "Phone",
+    email: "Email",
+    message: "Message",
+    submit: "Send",
+    submitting: "Sending…",
+    successTitle: "Message sent",
+    success: "Thank you. We will reply on business days.",
+    errorTitle: "Could not send",
+    error: "Check the fields and try again.",
+  },
+  sitemapPage: {
+    title: "Site map",
+    intro: "Pages of the National Investment Fund of the Kyrgyz Republic website.",
+    newsTitle: "News",
+  },
   footer: {
     addressLabel: "Address",
-    addressLines: [
-      "Kyrgyz Republic, 720001",
-      "Bishkek, Toktogul St. 125/1, Avangard BC,",
-      "8th floor,",
-    ],
-    towerA: 'Tower "A"',
-    rightWing: "right wing",
+    addressLines: ["Kyrgyz Republic, 720016", "Bishkek, 34 Samoylenko Street"],
     phoneLabel: "Phone:",
     hotlineLabel: "Hotline:",
     qrLabel: "Open on mobile",
-    copyright: "© 2026 Public Foundation “Fund for Implementation of Projects and Initiatives”",
+    contactsLink: "Contacts",
+    sitemapLink: "Site map",
+    copyright: "© 2026 OJSC “National Investment Fund of the Kyrgyz Republic”",
     developer: "Developer: Gaipov Bakyt",
     backToTop: "Back to top",
   },

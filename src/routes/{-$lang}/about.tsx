@@ -14,12 +14,10 @@ import {
   getAboutRegulatoryDocs,
 } from "@/lib/i18n/content";
 import { useT } from "@/lib/lang";
-import { pageMeta } from "@/lib/pageMeta";
+import { routeHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: pageMeta("О фонде — НИФ КР", "Цели фонда, руководство, корпоративное управление и документы Национального инвестиционного фонда Кыргызской Республики."),
-  }),
+export const Route = createFileRoute("/{-$lang}/about")({
+  head: ({ params }) => routeHead("about", params.lang, "/about"),
   component: AboutPage,
 });
 
@@ -102,10 +100,7 @@ function AboutPage() {
                   {doc.title}
                 </a>
               ) : (
-                <>
-                  {doc.title}
-                  <span className="ml-2 text-sm tracking-wide text-white/40">{t.common.comingSoon}</span>
-                </>
+                <span className="text-white/80">{t.about.reportPending}</span>
               )}
             </li>
           ))}

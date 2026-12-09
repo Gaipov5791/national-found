@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Link, useRouterState } from "@tanstack/react-router";
+import { useRouterState } from "@tanstack/react-router";
+import { LocaleLink } from "@/components/LocaleLink";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { BrandLockup } from "@/components/BrandLockup";
 import type { AboutPerson } from "@/components/sections/sectionContent";
@@ -79,9 +80,13 @@ export function DetailPageLayout({
 
       <div className={`mx-auto w-full ${wide ? "max-w-6xl" : "max-w-3xl"}`}>
         <header className="flex flex-wrap items-center justify-between gap-3 border-b border-white/20 pb-6 sm:gap-4">
-          <Link to="/" hash={returnSection ?? undefined} className="inline-flex max-w-[min(100%,20rem)] items-center sm:max-w-[24rem]">
+          <LocaleLink
+            to="/"
+            hash={returnSection ?? undefined}
+            className="inline-flex max-w-[min(100%,20rem)] items-center sm:max-w-[24rem]"
+          >
             <BrandLockup lang={lang} tone="white" size="sm" />
-          </Link>
+          </LocaleLink>
           <div className="flex items-center gap-3 sm:gap-4">
             <div className="flex items-center gap-1.5" aria-label={t.common.language}>
               {LANGS.map((l) => (
@@ -100,13 +105,13 @@ export function DetailPageLayout({
                 </button>
               ))}
             </div>
-            <Link
+            <LocaleLink
               to="/"
               hash={returnSection ?? undefined}
               className="text-xs font-semibold tracking-[0.12em] text-white/70 transition hover:text-[color:var(--gold)] sm:text-sm"
             >
               {t.common.backHome}
-            </Link>
+            </LocaleLink>
           </div>
         </header>
         <h1
@@ -121,6 +126,14 @@ export function DetailPageLayout({
         <div className="mt-6 space-y-5 text-base leading-relaxed sm:mt-8 sm:space-y-6 sm:text-lg md:text-xl">
           {children}
         </div>
+        <footer className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-white/15 pt-5 text-xs font-semibold tracking-[0.12em] text-white/65 sm:text-sm">
+          <LocaleLink to="/contacts" className="transition hover:text-white">
+            {t.footer.contactsLink}
+          </LocaleLink>
+          <LocaleLink to="/sitemap" className="transition hover:text-white">
+            {t.footer.sitemapLink}
+          </LocaleLink>
+        </footer>
       </div>
     </main>
   );

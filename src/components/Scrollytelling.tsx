@@ -1,4 +1,5 @@
 import { useCallback, useMemo, useRef, useState, type RefObject } from "react";
+import { useNavigate } from "@tanstack/react-router";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -10,11 +11,9 @@ import { syncPanoramaToTimelineTime } from "@/components/sections/PanoramaScroll
 import { computeTimelineMarkers } from "@/components/sections/sceneAnimationShared";
 import { ensureGsapPlugins, getNavScrollDesktopEase } from "@/lib/gsap-client";
 import { LANGS, useLang } from "@/lib/lang";
+import { localizePathname } from "@/lib/locale";
 import { NAV_CONFIG, NAV_SCENE_BY_ID, type NavId } from "@/lib/navConfig";
-import {
-  getSectionSceneLabel,
-  type SectionSceneLabel,
-} from "@/lib/sectionNavigation";
+import { getSectionSceneLabel, type SectionSceneLabel } from "@/lib/sectionNavigation";
 import { cn } from "@/lib/utils";
 
 const SCROLL_DISTANCE_DESKTOP = 15800;
@@ -51,7 +50,7 @@ function snapMasterTimeline(
     panoramaBgRef: RefObject<HTMLDivElement | null>;
     panoramaImgRef: RefObject<HTMLImageElement | null>;
     permanentCloudRef: RefObject<HTMLDivElement | null>;
-  }
+  },
 ) {
   const mobile = window.innerWidth < 768;
   const scrubTween = scrollTrigger.getTween();
@@ -62,21 +61,17 @@ function snapMasterTimeline(
     timeline.progress(scrollTrigger.progress, false);
   }
   // Panorama pan is applied via onUpdate — ScrollTrigger seeks often suppress it.
-  syncPanoramaToTimelineTime(
-    panoramaRefs,
-    timeline.time(),
-    computeTimelineMarkers(mobile),
-    mobile
-  );
+  syncPanoramaToTimelineTime(panoramaRefs, timeline.time(), computeTimelineMarkers(mobile), mobile);
 }
 
 export function Scrollytelling() {
   const { lang, setLang, t } = useLang();
+  const navigate = useNavigate();
   const [counterProgress, setCounterProgress] = useState(0);
   const returnSectionHandledRef = useRef(false);
   /** Hide first paint when returning via hash so hero→MSB scrub never flashes. */
-  const [sceneReady, setSceneReady] = useState(
-    () => (typeof window === "undefined" ? true : !getSectionSceneLabel(window.location.hash))
+  const [sceneReady, setSceneReady] = useState(() =>
+    typeof window === "undefined" ? true : !getSectionSceneLabel(window.location.hash),
   );
   const refs = useSceneRefs();
 
@@ -86,7 +81,7 @@ export function Scrollytelling() {
         id: item.id,
         label: t.nav[item.id],
       })),
-    [t]
+    [t],
   );
 
   const scrollToSection = useCallback(
@@ -116,7 +111,7 @@ export function Scrollytelling() {
 
         target = Math.max(
           scrollTrigger.start,
-          Math.min(scrollTrigger.end, Math.round(targetScrollPos - navOffset))
+          Math.min(scrollTrigger.end, Math.round(targetScrollPos - navOffset)),
         );
       }
 
@@ -148,13 +143,22 @@ export function Scrollytelling() {
         ease: "expo.out",
       });
     },
-    [refs]
+    [refs],
   );
 
   const scrollToSectionRef = useRef(scrollToSection);
   scrollToSectionRef.current = scrollToSection;
 
-  const handleNavClick = useCallback((id: NavId) => scrollToSection(id), [scrollToSection]);
+  const handleNavClick = useCallback(
+    (id: NavId) => {
+      if (id === "contacts") {
+        void navigate({ href: localizePathname("/contacts", lang) });
+        return;
+      }
+      scrollToSection(id);
+    },
+    [lang, navigate, scrollToSection],
+  );
   const scrollToTop = useCallback(() => scrollToSection("home"), [scrollToSection]);
 
   const scrollDownFromHero = useCallback(() => {
@@ -170,7 +174,7 @@ export function Scrollytelling() {
     if (scrollTrigger?.labelToScroll) {
       target = Math.max(
         scrollTrigger.start,
-        Math.min(scrollTrigger.end, Math.round(scrollTrigger.labelToScroll("sc_counters")))
+        Math.min(scrollTrigger.end, Math.round(scrollTrigger.labelToScroll("sc_counters"))),
       );
     }
 
@@ -282,7 +286,7 @@ export function Scrollytelling() {
 
       return () => mm.revert();
     },
-    { scope: refs.rootRef }
+    { scope: refs.rootRef },
   );
 
   return (

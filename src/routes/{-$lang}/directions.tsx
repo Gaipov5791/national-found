@@ -4,12 +4,10 @@ import { SectionCard } from "@/components/sections/SectionCard";
 import { DETAIL_CARDS_GRID } from "@/components/sections/sectionLayout";
 import { getDirectionCards } from "@/lib/i18n/content";
 import { useT } from "@/lib/lang";
-import { pageMeta } from "@/lib/pageMeta";
+import { routeHead } from "@/lib/routeHead";
 
-export const Route = createFileRoute("/directions")({
-  head: () => ({
-    meta: pageMeta("Перспективные направления — НИФ КР", "Приоритетные отрасли и перспективные направления инвестиций Национального инвестиционного фонда Кыргызской Республики."),
-  }),
+export const Route = createFileRoute("/{-$lang}/directions")({
+  head: ({ params }) => routeHead("directions", params.lang, "/directions"),
   component: DirectionsPage,
 });
 

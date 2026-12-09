@@ -1,12 +1,12 @@
 import { useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { LocaleLink, type SitePath } from "@/components/LocaleLink";
 import { useCanHover } from "@/hooks/use-can-hover";
 import { useT } from "@/lib/lang";
 import type { SectionSceneLabel } from "@/lib/sectionNavigation";
 import { cn } from "@/lib/utils";
 
 type DetailLinkButtonProps = {
-  to: string;
+  to: SitePath;
   originSection: SectionSceneLabel;
   label?: string;
   className?: string;
@@ -40,10 +40,10 @@ export function DetailLinkButton({
       className={cn(
         "pointer-events-auto relative z-[60] mt-5 sm:mt-7",
         block ? "flex w-full" : "inline-block",
-        containerClassName
+        containerClassName,
       )}
     >
-      <Link
+      <LocaleLink
         to={to}
         hash={originSection}
         data-cursor-hover
@@ -54,15 +54,20 @@ export function DetailLinkButton({
         onBlur={() => setHovered(false)}
         style={{
           transform: canHover && hovered ? "scale(1.1)" : "scale(1)",
-          transition: "transform 0.3s ease-out, border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease",
+          transition:
+            "transform 0.3s ease-out, border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease",
         }}
-        className={cn("pointer-events-auto", block ? blockButtonClassName : buttonClassName, className)}
+        className={cn(
+          "pointer-events-auto",
+          block ? blockButtonClassName : buttonClassName,
+          className,
+        )}
       >
         {resolvedLabel}
         <span aria-hidden className="ml-2 opacity-80 sm:ml-2.5">
           →
         </span>
-      </Link>
+      </LocaleLink>
     </span>
   );
 }
