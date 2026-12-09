@@ -2,7 +2,7 @@ import { useState } from "react";
 import { LocaleLink, type SitePath } from "@/components/LocaleLink";
 import { useCanHover } from "@/hooks/use-can-hover";
 import { useT } from "@/lib/lang";
-import type { SectionSceneLabel } from "@/lib/sectionNavigation";
+import { saveReturnSection, type SectionSceneLabel } from "@/lib/sectionNavigation";
 import { cn } from "@/lib/utils";
 
 type DetailLinkButtonProps = {
@@ -45,7 +45,7 @@ export function DetailLinkButton({
     >
       <LocaleLink
         to={to}
-        hash={originSection}
+        onClick={() => saveReturnSection(originSection)}
         data-cursor-hover
         data-detail-link
         onMouseEnter={() => canHover && setHovered(true)}

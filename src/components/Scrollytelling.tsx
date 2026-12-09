@@ -13,7 +13,11 @@ import { ensureGsapPlugins, getNavScrollDesktopEase } from "@/lib/gsap-client";
 import { LANGS, useLang } from "@/lib/lang";
 import { localizePathname } from "@/lib/locale";
 import { NAV_CONFIG, NAV_SCENE_BY_ID, type NavId } from "@/lib/navConfig";
-import { getSectionSceneLabel, type SectionSceneLabel } from "@/lib/sectionNavigation";
+import {
+  consumeReturnSection,
+  peekReturnSection,
+  type SectionSceneLabel,
+} from "@/lib/sectionNavigation";
 import { cn } from "@/lib/utils";
 
 const SCROLL_DISTANCE_DESKTOP = 15800;
@@ -69,9 +73,9 @@ export function Scrollytelling() {
   const navigate = useNavigate();
   const [counterProgress, setCounterProgress] = useState(0);
   const returnSectionHandledRef = useRef(false);
-  /** Hide first paint when returning via hash so hero→MSB scrub never flashes. */
+  /** Hide first paint when returning to a section so hero→MSB scrub never flashes. */
   const [sceneReady, setSceneReady] = useState(() =>
-    typeof window === "undefined" ? true : !getSectionSceneLabel(window.location.hash),
+    typeof window === "undefined" ? true : !peekReturnSection(),
   );
   const refs = useSceneRefs();
 
@@ -205,7 +209,7 @@ export function Scrollytelling() {
           setSceneReady(true);
           return;
         }
-        const returnSection = getSectionSceneLabel(window.location.hash);
+        const returnSection = consumeReturnSection();
         const navItem = NAV_CONFIG.find((item) => item.scene === returnSection);
         if (!navItem) {
           setSceneReady(true);

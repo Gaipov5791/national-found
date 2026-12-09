@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { useRouterState } from "@tanstack/react-router";
 import { LocaleLink } from "@/components/LocaleLink";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { BrandLockup } from "@/components/BrandLockup";
@@ -7,7 +6,6 @@ import type { AboutPerson } from "@/components/sections/sectionContent";
 import { clearScrollerProxy, ensureGsapPlugins } from "@/lib/gsap-client";
 import { LANGS, langDisplayLabel, useLang, useT } from "@/lib/lang";
 import { preloadScrollytelling } from "@/lib/preloadScrollytelling";
-import { getSectionSceneLabel } from "@/lib/sectionNavigation";
 
 /** Clear leftover Lenis / ScrollTrigger scroll locks after leaving the landing. */
 function restoreDocumentScroll() {
@@ -56,10 +54,6 @@ export function DetailPageLayout({
 }: DetailPageLayoutProps) {
   const t = useT();
   const { lang, setLang } = useLang();
-  const locationHash = useRouterState({
-    select: (state) => state.location.hash,
-  });
-  const returnSection = getSectionSceneLabel(locationHash);
 
   useEffect(() => {
     restoreDocumentScroll();
@@ -82,7 +76,6 @@ export function DetailPageLayout({
         <header className="flex flex-wrap items-center justify-between gap-3 border-b border-white/20 pb-6 sm:gap-4">
           <LocaleLink
             to="/"
-            hash={returnSection ?? undefined}
             className="inline-flex max-w-[min(100%,20rem)] items-center sm:max-w-[24rem]"
           >
             <BrandLockup lang={lang} tone="white" size="sm" />
@@ -107,7 +100,6 @@ export function DetailPageLayout({
             </div>
             <LocaleLink
               to="/"
-              hash={returnSection ?? undefined}
               className="text-xs font-semibold tracking-[0.12em] text-white/70 transition hover:text-[color:var(--gold)] sm:text-sm"
             >
               {t.common.backHome}
