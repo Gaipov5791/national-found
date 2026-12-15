@@ -18,6 +18,23 @@ export type NewsItem = {
  */
 export const NEWS_ITEMS: readonly NewsItem[] = [
   {
+    id: "laptop-supply",
+    date: "2026-12-15",
+    image: "/images/news/laptop-supply.jpg",
+    title: {
+      RU: "ОАО «Национальный инвестиционный фонд Кыргызской Республики» запрашивает коммерческие предложения на поставку ноутбуков",
+      KG: "«Кыргыз Республикасынын Улуттук инвестициялык фонду» ААК ноутбуктарды жеткирүү боюнча коммерциялык сунуштарды сурайт",
+      EN: "OJSC “National Investment Fund of the Kyrgyz Republic” requests commercial proposals for the supply of laptops",
+      ZH: "吉尔吉斯共和国国家投资基金就笔记本电脑供货公开征集商业报价",
+    },
+    excerpt: {
+      RU: "ОАО «Национальный инвестиционный фонд Кыргызской Республики» приглашает заинтересованных поставщиков представить коммерческие предложения на поставку ноутбуков в количестве 3 единиц. Техническое задание прилагается.",
+      KG: "«Кыргыз Республикасынын Улуттук инвестициялык фонду» ААК 3 даана ноутбук жеткирүү боюнча коммерциялык сунуштарды тапшырууга кызыкдар жеткирүүчүлөрдү чакырат. Техникалык тапшырма тиркелет.",
+      EN: "OJSC “National Investment Fund of the Kyrgyz Republic” invites interested suppliers to submit commercial proposals for the supply of 3 laptops. The terms of reference are attached.",
+      ZH: "吉尔吉斯共和国国家投资基金诚邀相关供应商就3台笔记本电脑的供货提交商业报价。技术任务书附后。",
+    },
+  },
+  {
     id: "epc-hilton-december",
     date: "2026-12-14",
     image: "/images/news/epc-hilton-december.jpg",

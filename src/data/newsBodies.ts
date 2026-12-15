@@ -4,6 +4,136 @@ import type { Lang } from "@/lib/lang";
 export type NewsBodyByLang = Partial<Record<Lang, string>>;
 
 export const NEWS_BODIES: Record<string, NewsBodyByLang> = {
+  "laptop-supply": {
+    RU: `<p>ОАО «Национальный инвестиционный фонд Кыргызской Республики» (далее — Фонд) приглашает заинтересованных поставщиков представить коммерческие предложения на поставку ноутбуков в количестве 3 (трех) единиц в соответствии с техническими характеристиками, указанными в техническом задании.</p>
+<p>К подаче коммерческих предложений приглашаются полномочные заинтересованные юридические и физические лица, осуществляющие предпринимательскую деятельность в соответствии с законодательством Кыргызской Республики.</p>
+<p>Заинтересованным участникам необходимо ознакомиться с требованиями, изложенными в техническом задании, и представить коммерческое предложение с указанием стоимости, производителя, модели и технических характеристик предлагаемого оборудования.</p>
+<p><strong>Для участия в запросе коммерческих предложений участник должен представить следующие документы:</strong></p>
+<ul>
+<li>коммерческое предложение с указанием стоимости в сомах, производителя, модели и подробных технических характеристик предлагаемого товара;</li>
+<li>копию свидетельства о государственной регистрации юридического лица либо индивидуального предпринимателя;</li>
+<li>документ, подтверждающий полномочия должностного лица или представителя;</li>
+<li>справку органа налоговой службы об отсутствии задолженности по налогам и страховым взносам, действительную на дату подачи коммерческого предложения;</li>
+<li>гарантийное письмо о том, что участник не находится в процессе ликвидации или процедуре банкротства, его имущество не находится под арестом, финансово-хозяйственная деятельность не приостановлена, а также отсутствуют судебные, административные и уголовные разбирательства, которые могут повлиять на исполнение обязательств по договору;</li>
+<li>заверенные подписью руководителя и печатью копии рекомендательных писем или отзывов клиентов (при наличии).</li>
+</ul>
+<p>Конкурсное предложение должно быть направлено в формате PDF на электронную почту: <a href="mailto:office@nif.kg">office@nif.kg</a>. При этом в теме электронного письма необходимо указать предмет закупки: «Поставка ноутбуков», или представить его в бумажном виде по адресу: г. Бишкек, ул. Самойленко, 38.</p>
+<p><strong>Коммерческие предложения (с указанием стоимости в сомах) принимаются до 10:00, 23 декабря 2026 года.</strong></p>
+<p>Заявки, поступившие после истечения указанного срока, рассмотрению не подлежат.</p>
+<p>Конкурсная комиссия рассмотрит предложения от физических и/или юридических лиц, обладающих необходимой квалификацией и опытом поставки аналогичного оборудования. Отбор заявок будет осуществляться в соответствии с внутренними локальными актами ОАО «Национальный инвестиционный фонд Кыргызской Республики».</p>
+<p>Дополнительную информацию об условиях запроса коммерческих предложений можно получить по адресу: г. Бишкек, ул. Самойленко, 38, или по телефонам: 0312 88 66 68, 0776 52 42 89.</p>
+<p>Объявление размещено 15 декабря 2026 года.</p>
+<p><strong>Техническое задание</strong></p>
+<ul>
+<li>процессор — Intel Core i5 не менее 13 поколения;</li>
+<li>оперативная память — не менее 16 GB DDR5;</li>
+<li>жесткий диск — не менее 512 GB SSD M.2 NVMe PCIe;</li>
+<li>экран — не менее 15,6 дюйма, разрешение Full HD (1920×1080);</li>
+<li>сетевые модули — не менее Wi-Fi 5 (802.11ac) или Wi-Fi 6, Bluetooth 5.0 и выше;</li>
+<li>дополнительно — клавиатура с русской раскладкой, тачпад, зарядное устройство, сумка и компьютерная мышь в комплекте;</li>
+<li>порты — не менее 1 × HDMI, 2 × USB 3 и выше, 1 × аудиовыход, стандартный разъем для сетевых кабелей (LAN/UTP);</li>
+<li>доставка — по адресу: г. Бишкек, ул. Самойленко, 38;</li>
+<li>количество — 3 ед.;</li>
+<li>гарантия — не менее 1 года.</li>
+</ul>
+<p><a href="/docs/news/laptop-supply.docx" download>Запрос коммерческих предложений</a></p>`,
+    KG: `<p>«Кыргыз Республикасынын Улуттук инвестициялык фонду» ААК (мындан ары — Фонд) техникалык тапшырмада көрсөтүлгөн техникалык мүнөздөмөлөргө ылайык 3 (үч) даана ноутбук жеткирүү боюнча коммерциялык сунуштарды тапшырууга кызыкдар жеткирүүчүлөрдү чакырат.</p>
+<p>Коммерциялык сунуштарды тапшырууга Кыргыз Республикасынын мыйзамдарына ылайык ишкердик ишмердүүлүктү жүргүзгөн ыйгарым укуктуу кызыкдар юридикалык жана жеке жактар чакырылат.</p>
+<p>Кызыкдар катышуучулар техникалык тапшырмада баяндалган талаптар менен таанышып, сунушталган жабдуунун наркын, өндүрүүчүсүн, моделин жана техникалык мүнөздөмөлөрүн көрсөтүү менен коммерциялык сунуш тапшырууга тийиш.</p>
+<p><strong>Коммерциялык сунуштарды суроого катышуу үчүн катышуучу төмөнкү документтерди тапшырууга тийиш:</strong></p>
+<ul>
+<li>наркы сом менен, өндүрүүчүсү, модели жана сунушталган товардын толук техникалык мүнөздөмөлөрү көрсөтүлгөн коммерциялык сунуш;</li>
+<li>юридикалык жактын же жеке ишкердин мамлекеттик каттоо күбөлүгүнүн көчүрмөсү;</li>
+<li>кызмат адамынын же өкүлдүн ыйгарым укугун ырастоочу документ;</li>
+<li>коммерциялык сунуш берилген күнгө жарактуу, салык жана камсыздандыруу төгүмдөрү боюнча карыз жок экендиги жөнүндө салык кызматынын справкасы;</li>
+<li>катышуучу жоюу процессинде же банкроттук процедурасында эмес экендиги, анын мүлкү камакка алынбагандыгы, финансылык-чарбалык иши токтотулбагандыгы, ошондой эле келишим боюнча милдеттенмелердин аткарылышына таасир этиши мүмкүн болгон соттук, административдик жана кылмыш иштери жок экендиги жөнүндө кепилдик кат;</li>
+<li>жетекчинин колу жана мөөрү менен күбөлөндүрүлгөн сунуш каттарынын же кардарлардын пикирлеринин көчүрмөлөрү (бар болсо).</li>
+</ul>
+<p>Сынактык сунуш PDF форматында электрондук почтага жөнөтүлүүгө тийиш: <a href="mailto:office@nif.kg">office@nif.kg</a>. Мында каттын темасында сатып алуунун предметин көрсөтүү зарыл: «Ноутбуктарды жеткирүү». Сунуш ошондой эле кагаз түрүндө төмөнкү дарекке тапшырылышы мүмкүн: Бишкек ш., Самойленко көч., 38.</p>
+<p><strong>Коммерциялык сунуштар (наркы сом менен көрсөтүлүп) 2026-жылдын 23-декабры, саат 10:00гө чейин кабыл алынат.</strong></p>
+<p>Белгиленген мөөнөт өткөндөн кийин келип түшкөн өтүнмөлөр каралбайт.</p>
+<p>Сынак комиссиясы окшош жабдууларды жеткирүү боюнча керектүү квалификацияга жана тажрыйбага ээ болгон жеке жана/же юридикалык жактардын сунуштарын карайт. Өтүнмөлөрдү тандоо «Кыргыз Республикасынын Улуттук инвестициялык фонду» ААКнын ички локалдык актыларына ылайык жүргүзүлөт.</p>
+<p>Коммерциялык сунуштарды суроонун шарттары боюнча кошумча маалыматты төмөнкү дарек боюнча же телефондор аркылуу алууга болот: Бишкек ш., Самойленко көч., 38; 0312 88 66 68, 0776 52 42 89.</p>
+<p>Жарыя 2026-жылдын 15-декабрында жайгаштырылган.</p>
+<p><strong>Техникалык тапшырма</strong></p>
+<ul>
+<li>процессор — Intel Core i5, кеминде 13-муун;</li>
+<li>оперативдүү эс — кеминде 16 GB DDR5;</li>
+<li>катуу диск — кеминде 512 GB SSD M.2 NVMe PCIe;</li>
+<li>экран — кеминде 15,6 дюйм, Full HD (1920×1080) чечилиши;</li>
+<li>тармак модулдары — кеминде Wi-Fi 5 (802.11ac) же Wi-Fi 6, Bluetooth 5.0 жана андан жогору;</li>
+<li>кошумча — орус тилиндеги клавиатура, тачпад, заряддагыч, сумка жана компьютер чычканы комплектте;</li>
+<li>порттор — кеминде 1 × HDMI, 2 × USB 3 жана андан жогору, 1 × аудиочыгыш, тармак кабели үчүн стандарттуу уяча (LAN/UTP);</li>
+<li>жеткирүү — Бишкек ш., Самойленко көч., 38;</li>
+<li>саны — 3 даана;</li>
+<li>кепилдик — кеминде 1 жыл.</li>
+</ul>
+<p><a href="/docs/news/laptop-supply.docx" download>Коммерциялык сунуштарды суроо</a></p>`,
+    EN: `<p>OJSC “National Investment Fund of the Kyrgyz Republic” (the Fund) invites interested suppliers to submit commercial proposals for the supply of 3 (three) laptops in accordance with the technical specifications set out in the terms of reference.</p>
+<p>Authorized interested legal entities and individuals engaged in entrepreneurial activity in accordance with the laws of the Kyrgyz Republic are invited to submit commercial proposals.</p>
+<p>Interested participants must review the requirements set out in the terms of reference and submit a commercial proposal stating the cost, manufacturer, model, and technical specifications of the equipment offered.</p>
+<p><strong>To participate in the request for commercial proposals, the participant must submit the following documents:</strong></p>
+<ul>
+<li>a commercial proposal stating the cost in soms, the manufacturer, the model, and the detailed technical specifications of the goods offered;</li>
+<li>a copy of the state registration certificate of the legal entity or individual entrepreneur;</li>
+<li>a document confirming the authority of the official or representative;</li>
+<li>a certificate from the tax authority confirming the absence of tax and social contribution arrears, valid on the date the commercial proposal is submitted;</li>
+<li>a guarantee letter confirming that the participant is not in liquidation or bankruptcy, that its property is not under seizure, that its financial and business activities have not been suspended, and that there are no judicial, administrative, or criminal proceedings that could affect performance of the contract;</li>
+<li>copies of letters of recommendation or client testimonials certified by the signature of the head and the seal (if available).</li>
+</ul>
+<p>The tender proposal must be sent in PDF format to <a href="mailto:office@nif.kg">office@nif.kg</a>. The subject line must state the subject of procurement: “Supply of laptops”. The proposal may also be submitted on paper at: Bishkek, 38 Samoilenko Street.</p>
+<p><strong>Commercial proposals (with the cost indicated in soms) are accepted until 10:00 on 23 December 2026.</strong></p>
+<p>Applications received after the deadline will not be considered.</p>
+<p>The tender commission will consider proposals from individuals and/or legal entities with the necessary qualifications and experience in supplying similar equipment. Applications will be selected in accordance with the internal regulations of OJSC “National Investment Fund of the Kyrgyz Republic”.</p>
+<p>Additional information on the terms of the request for commercial proposals can be obtained at: Bishkek, 38 Samoilenko Street, or by phone: 0312 88 66 68, 0776 52 42 89.</p>
+<p>The announcement was published on 15 December 2026.</p>
+<p><strong>Terms of reference</strong></p>
+<ul>
+<li>processor — Intel Core i5, at least 13th generation;</li>
+<li>memory — at least 16 GB DDR5;</li>
+<li>storage — at least 512 GB SSD M.2 NVMe PCIe;</li>
+<li>display — at least 15.6 inches, Full HD (1920×1080);</li>
+<li>wireless — at least Wi-Fi 5 (802.11ac) or Wi-Fi 6, Bluetooth 5.0 or higher;</li>
+<li>included — a keyboard with a Russian layout, touchpad, charger, bag, and computer mouse;</li>
+<li>ports — at least 1 × HDMI, 2 × USB 3 or higher, 1 × audio output, and a standard network cable socket (LAN/UTP);</li>
+<li>delivery — Bishkek, 38 Samoilenko Street;</li>
+<li>quantity — 3 units;</li>
+<li>warranty — at least 1 year.</li>
+</ul>
+<p><a href="/docs/news/laptop-supply.docx" download>Request for commercial proposals</a></p>`,
+    ZH: `<p>吉尔吉斯共和国国家投资基金（以下简称“基金”）诚邀相关供应商按照技术任务书列明的技术规格，就供应3（三）台笔记本电脑提交商业报价。</p>
+<p>依据吉尔吉斯共和国法律从事经营活动的授权法人及自然人可提交商业报价。</p>
+<p>有意参与者须阅读技术任务书中的要求，并在报价中列明所供设备的价格、生产商、型号及技术规格。</p>
+<p><strong>参与本次商业报价征集须提交以下文件：</strong></p>
+<ul>
+<li>商业报价，以索姆列明价格，并载明生产商、型号及所供货物的详细技术规格；</li>
+<li>法人或个体工商户国家注册证明复印件；</li>
+<li>证明公职人员或代表权限的文件；</li>
+<li>税务机关出具的、在提交报价之日有效的无税费及社保欠款证明；</li>
+<li>保证函，确认参与方未处于清算或破产程序，财产未被查封，财务经营活动未被中止，且不存在可能影响合同履行的司法、行政及刑事诉讼；</li>
+<li>经负责人签字并加盖公章的推荐信或客户评价复印件（如有）。</li>
+</ul>
+<p>投标文件须以PDF格式发送至<a href="mailto:office@nif.kg">office@nif.kg</a>。邮件主题须注明采购事项：“笔记本电脑供货”。报价也可纸质提交至：比什凯克市萨莫伊连科街38号。</p>
+<p><strong>商业报价（以索姆计价）受理截止时间为2026年12月23日10:00。</strong></p>
+<p>截止日期后收到的申请不予受理。</p>
+<p>招标委员会将审议具备供应同类设备所需资质和经验的自然人和（或）法人的报价。遴选依照吉尔吉斯共和国国家投资基金的内部规章进行。</p>
+<p>有关商业报价征集条件的补充信息，请至比什凯克市萨莫伊连科街38号查询，或致电：0312 88 66 68，0776 52 42 89。</p>
+<p>本公告发布于2026年12月15日。</p>
+<p><strong>技术任务书</strong></p>
+<ul>
+<li>处理器——Intel Core i5，不低于第13代；</li>
+<li>内存——不低于16 GB DDR5；</li>
+<li>硬盘——不低于512 GB SSD M.2 NVMe PCIe；</li>
+<li>屏幕——不低于15.6英寸，Full HD（1920×1080）；</li>
+<li>网络模块——不低于Wi-Fi 5（802.11ac）或Wi-Fi 6，Bluetooth 5.0及以上；</li>
+<li>随附——俄语键盘、触控板、充电器、电脑包及鼠标；</li>
+<li>接口——不低于1个HDMI、2个USB 3及以上、1个音频输出，以及标准网线接口（LAN/UTP）；</li>
+<li>交付地址——比什凯克市萨莫伊连科街38号；</li>
+<li>数量——3台；</li>
+<li>保修——不少于1年。</li>
+</ul>
+<p><a href="/docs/news/laptop-supply.docx" download>商业报价征集文件</a></p>`,
+  },
   "epc-hilton-december": {
     RU: `<p>ОАО «Национальный инвестиционный фонд Кыргызской Республики» (далее – НИФ / Фонд) приглашает принять участие в отборе EPC-подрядчика для реализации проекта «Создание современного курортного комплекса международного уровня на базе действующего пансионата».</p>
 <p>Место реализации проекта: Тюпский район, Иссык-Кульская область, Кыргызская Республика.</p>
